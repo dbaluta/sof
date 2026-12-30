@@ -10,6 +10,10 @@ list(APPEND TPLGS
 "imx95-wm8962\;sof-imx95-wm8962\;SAI_DAI_INDEX=3,STREAM_CODEC_NAME=sai3-wm8962"
 # IPC4 topology for i.MX95 + WM8962 Codec - duplex (playback + capture)
 "imx95-wm8962-duplex\;sof-imx95-wm8962-duplex\;SAI_DAI_INDEX=3,STREAM_CODEC_NAME=sai3-wm8962"
+# IPC4 topology for i.MX95 + CS42448 Codec, clocks from the SAI - playback only
+"imx95-wm8962\;sof-imx95-cs42448\;SAI_DAI_INDEX=3,STREAM_CODEC_NAME=sai3-cs42448,SAI_CLOCK_PROVIDER=codec_consumer"
+# IPC4 topology for i.MX95 + CS42448 Codec, clocks from the SAI - duplex (playback + capture)
+"imx95-wm8962-duplex\;sof-imx95-cs42448-duplex\;SAI_DAI_INDEX=3,STREAM_CODEC_NAME=sai3-cs42448,SAI_CLOCK_PROVIDER=codec_consumer"
 # IPC4 topology for i.MX8QM/i.MX8QXP + WM8960 Codec on SAI1 - playback only
 "imx8-wm8960\;sof-imx8-wm8960\;SAI_DAI_INDEX=1,STREAM_CODEC_NAME=sai1-wm8960-hifi"
 # IPC4 topology for i.MX8QM/i.MX8QXP + WM8960 Codec on SAI1 - duplex
